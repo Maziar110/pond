@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.16.4](https://github.com/tenequm/pond/compare/v0.16.3...v0.16.4) - 2026-08-27
+
+### <!-- 5 -->📚 Documentation
+- harden the Windows install path from live fresh-eyes verification ([#191](https://github.com/tenequm/pond/pull/191)) ([a7d1b5c](https://github.com/tenequm/pond/commit/a7d1b5c86ed6727484e2e85d822d27a84848ac92))
+  Windows install docs now name the git prerequisite for `scoop bucket add` and the `core.longpaths` and `--target` steps a source build needs. Installed via `cargo binstall`? You have `pond.exe` only - use Scoop or the zip for scheduled sync.
+
+**Full Changelog**: https://github.com/tenequm/pond/compare/v0.16.3...v0.16.4
+
 ## [0.16.3](https://github.com/tenequm/pond/compare/v0.16.2...v0.16.3) - 2026-08-26
 
 ### <!-- 2 -->🐛 Bug Fixes
